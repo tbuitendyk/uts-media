@@ -16,6 +16,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: reserve](en/10-reserve-glossary.md)
 - [A word for testing a trading rule: the greenlight](en/11-greenlight-glossary.md)
 - [A word for testing a trading rule: held](en/12-held-glossary.md)
+- [A word for testing a trading rule: the no-information run](en/13-no-information-run-glossary.md)
 
 ## Español
 
@@ -31,6 +32,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: la reserva](es/10-reserve-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el greenlight](es/11-greenlight-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el retenido](es/12-held-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: la ejecución sin información](es/13-no-information-run-glossary.md)
 
 ## Português
 
@@ -46,6 +48,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: a reserva](pt/10-reserve-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o greenlight](pt/11-greenlight-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o retido](pt/12-held-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a execução sem informação](pt/13-no-information-run-glossary.md)
 
 ## Deutsch
 
@@ -61,6 +64,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: die Reserve](de/10-reserve-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Greenlight](de/11-greenlight-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: zurückgehalten](de/12-held-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: der Durchlauf ohne Information](de/13-no-information-run-glossary.md)
 
 ## 日本語
 
@@ -76,6 +80,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：リザーブ](ja/10-reserve-glossary.md)
 - [取引ルールを確かめるための言葉：グリーンライト](ja/11-greenlight-glossary.md)
 - [取引ルールを確かめるための言葉：ホールド](ja/12-held-glossary.md)
+- [取引ルールを確かめるための言葉：情報を持たない実行](ja/13-no-information-run-glossary.md)
 
 ## 한국어
 
@@ -91,5 +96,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 리저브](ko/10-reserve-glossary.md)
 - [거래 규칙을 검증하는 말: 그린라이트](ko/11-greenlight-glossary.md)
 - [거래 규칙을 검증하는 말: 홀드](ko/12-held-glossary.md)
+- [거래 규칙을 검증하는 말: 정보 없는 실행](ko/13-no-information-run-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
