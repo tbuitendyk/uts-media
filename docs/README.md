@@ -17,6 +17,8 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the greenlight](en/11-greenlight-glossary.md)
 - [A word for testing a trading rule: held](en/12-held-glossary.md)
 - [A word for testing a trading rule: the no-information run](en/13-no-information-run-glossary.md)
+- [What an exchange API key should and should not be able to do](en/14-what-an-api-key-should-do.md)
+- [A word for testing a trading rule: the record set](en/15-record-set-glossary.md)
 
 ## Español
 
@@ -33,6 +35,8 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el greenlight](es/11-greenlight-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el retenido](es/12-held-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la ejecución sin información](es/13-no-information-run-glossary.md)
+- [Lo que una clave API de un exchange debería y no debería poder hacer](es/14-what-an-api-key-should-do.md)
+- [Una palabra para poner a prueba una regla de trading: el conjunto de registros](es/15-record-set-glossary.md)
 
 ## Português
 
@@ -49,6 +53,8 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o greenlight](pt/11-greenlight-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o retido](pt/12-held-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a execução sem informação](pt/13-no-information-run-glossary.md)
+- [O que uma chave de API de corretora deveria e não deveria poder fazer](pt/14-what-an-api-key-should-do.md)
+- [Uma palavra para testar uma regra de negociação: o conjunto de registros](pt/15-record-set-glossary.md)
 
 ## Deutsch
 
@@ -65,6 +71,8 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: das Greenlight](de/11-greenlight-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: zurückgehalten](de/12-held-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Durchlauf ohne Information](de/13-no-information-run-glossary.md)
+- [Was ein API-Schlüssel einer Börse können sollte und was nicht](de/14-what-an-api-key-should-do.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: der Datensatz](de/15-record-set-glossary.md)
 
 ## 日本語
 
@@ -81,6 +89,8 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：グリーンライト](ja/11-greenlight-glossary.md)
 - [取引ルールを確かめるための言葉：ホールド](ja/12-held-glossary.md)
 - [取引ルールを確かめるための言葉：情報を持たない実行](ja/13-no-information-run-glossary.md)
+- [取引所の API キーにできるべきこと、できてはいけないこと](ja/14-what-an-api-key-should-do.md)
+- [取引ルールを確かめるための言葉：記録セット](ja/15-record-set-glossary.md)
 
 ## 한국어
 
@@ -97,5 +107,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 그린라이트](ko/11-greenlight-glossary.md)
 - [거래 규칙을 검증하는 말: 홀드](ko/12-held-glossary.md)
 - [거래 규칙을 검증하는 말: 정보 없는 실행](ko/13-no-information-run-glossary.md)
+- [거래소 API 키가 할 수 있어야 하는 것과 할 수 없어야 하는 것](ko/14-what-an-api-key-should-do.md)
+- [거래 규칙을 검증하는 말: 레코드 세트](ko/15-record-set-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
