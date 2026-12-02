@@ -20,6 +20,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [What an exchange API key should and should not be able to do](en/14-what-an-api-key-should-do.md)
 - [A word for testing a trading rule: the record set](en/15-record-set-glossary.md)
 - [A word for testing a trading rule: the compare asset](en/16-compare-asset-glossary.md)
+- [A word for testing a trading rule: the timeframe](en/17-timeframe-glossary.md)
 
 ## Español
 
@@ -39,6 +40,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Lo que una clave API de un exchange debería y no debería poder hacer](es/14-what-an-api-key-should-do.md)
 - [Una palabra para poner a prueba una regla de trading: el conjunto de registros](es/15-record-set-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el activo de comparación](es/16-compare-asset-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el marco temporal](es/17-timeframe-glossary.md)
 
 ## Português
 
@@ -58,6 +60,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [O que uma chave de API de corretora deveria e não deveria poder fazer](pt/14-what-an-api-key-should-do.md)
 - [Uma palavra para testar uma regra de negociação: o conjunto de registros](pt/15-record-set-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o ativo de comparação](pt/16-compare-asset-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o prazo gráfico](pt/17-timeframe-glossary.md)
 
 ## Deutsch
 
@@ -77,6 +80,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Was ein API-Schlüssel einer Börse können sollte und was nicht](de/14-what-an-api-key-should-do.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Datensatz](de/15-record-set-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Vergleichswert](de/16-compare-asset-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: der Zeitrahmen](de/17-timeframe-glossary.md)
 
 ## 日本語
 
@@ -96,6 +100,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引所の API キーにできるべきこと、できてはいけないこと](ja/14-what-an-api-key-should-do.md)
 - [取引ルールを確かめるための言葉：記録セット](ja/15-record-set-glossary.md)
 - [取引ルールを確かめるための言葉：比較銘柄](ja/16-compare-asset-glossary.md)
+- [取引ルールを確かめるための言葉：時間軸](ja/17-timeframe-glossary.md)
 
 ## 한국어
 
@@ -115,5 +120,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래소 API 키가 할 수 있어야 하는 것과 할 수 없어야 하는 것](ko/14-what-an-api-key-should-do.md)
 - [거래 규칙을 검증하는 말: 레코드 세트](ko/15-record-set-glossary.md)
 - [거래 규칙을 검증하는 말: 비교 자산](ko/16-compare-asset-glossary.md)
+- [거래 규칙을 검증하는 말: 시간 프레임](ko/17-timeframe-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
