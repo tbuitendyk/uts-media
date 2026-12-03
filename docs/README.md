@@ -21,6 +21,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the record set](en/15-record-set-glossary.md)
 - [A word for testing a trading rule: the compare asset](en/16-compare-asset-glossary.md)
 - [A word for testing a trading rule: the timeframe](en/17-timeframe-glossary.md)
+- [A word for testing a trading rule: the sweep](en/18-sweep-glossary.md)
 
 ## Español
 
@@ -41,6 +42,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el conjunto de registros](es/15-record-set-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el activo de comparación](es/16-compare-asset-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el marco temporal](es/17-timeframe-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el barrido](es/18-sweep-glossary.md)
 
 ## Português
 
@@ -61,6 +63,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o conjunto de registros](pt/15-record-set-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o ativo de comparação](pt/16-compare-asset-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o prazo gráfico](pt/17-timeframe-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a varredura](pt/18-sweep-glossary.md)
 
 ## Deutsch
 
@@ -81,6 +84,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: der Datensatz](de/15-record-set-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Vergleichswert](de/16-compare-asset-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Zeitrahmen](de/17-timeframe-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: der Sweep](de/18-sweep-glossary.md)
 
 ## 日本語
 
@@ -101,6 +105,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：記録セット](ja/15-record-set-glossary.md)
 - [取引ルールを確かめるための言葉：比較銘柄](ja/16-compare-asset-glossary.md)
 - [取引ルールを確かめるための言葉：時間軸](ja/17-timeframe-glossary.md)
+- [取引ルールを確かめるための言葉：スイープ](ja/18-sweep-glossary.md)
 
 ## 한국어
 
@@ -121,5 +126,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 레코드 세트](ko/15-record-set-glossary.md)
 - [거래 규칙을 검증하는 말: 비교 자산](ko/16-compare-asset-glossary.md)
 - [거래 규칙을 검증하는 말: 시간 프레임](ko/17-timeframe-glossary.md)
+- [거래 규칙을 검증하는 말: 스윕](ko/18-sweep-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
