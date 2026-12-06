@@ -24,6 +24,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the sweep](en/18-sweep-glossary.md)
 - [A word for testing a trading rule: the paper book](en/19-paper-book-glossary.md)
 - [A word for testing a trading rule: look-ahead](en/20-look-ahead-glossary.md)
+- [A word for testing a trading rule: overfitting](en/21-overfitting-glossary.md)
 
 ## Español
 
@@ -47,6 +48,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el barrido](es/18-sweep-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el libro en papel](es/19-paper-book-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el sesgo de anticipación](es/20-look-ahead-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el sobreajuste](es/21-overfitting-glossary.md)
 
 ## Português
 
@@ -70,6 +72,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: a varredura](pt/18-sweep-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o livro em papel](pt/19-paper-book-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o viés de antecipação](pt/20-look-ahead-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o sobreajuste](pt/21-overfitting-glossary.md)
 
 ## Deutsch
 
@@ -93,6 +96,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: der Sweep](de/18-sweep-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Papierbuch](de/19-paper-book-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Look-ahead](de/20-look-ahead-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Überanpassung](de/21-overfitting-glossary.md)
 
 ## 日本語
 
@@ -116,6 +120,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：スイープ](ja/18-sweep-glossary.md)
 - [取引ルールを確かめるための言葉：ペーパーブック](ja/19-paper-book-glossary.md)
 - [取引ルールを確かめるための言葉：先読み](ja/20-look-ahead-glossary.md)
+- [取引ルールを確かめるための言葉：過剰適合](ja/21-overfitting-glossary.md)
 
 ## 한국어
 
@@ -139,5 +144,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 스윕](ko/18-sweep-glossary.md)
 - [거래 규칙을 검증하는 말: 페이퍼 북](ko/19-paper-book-glossary.md)
 - [거래 규칙을 검증하는 말: 미리 보기(룩어헤드)](ko/20-look-ahead-glossary.md)
+- [거래 규칙을 검증하는 말: 과적합](ko/21-overfitting-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
