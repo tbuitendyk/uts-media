@@ -27,6 +27,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: overfitting](en/21-overfitting-glossary.md)
 - [Why "the same inputs give the same answer" matters for trading research](en/22-same-inputs-same-answer.md)
 - [A word for testing a trading rule: committee](en/23-committee-glossary.md)
+- [A word for testing a trading rule: setting](en/24-setting-glossary.md)
 
 ## Español
 
@@ -53,6 +54,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el sobreajuste](es/21-overfitting-glossary.md)
 - [Por qué importa que "las mismas entradas den la misma respuesta" en la investigación de trading](es/22-same-inputs-same-answer.md)
 - [Una palabra para poner a prueba una regla de trading: el comité](es/23-committee-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el ajuste](es/24-setting-glossary.md)
 
 ## Português
 
@@ -79,6 +81,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o sobreajuste](pt/21-overfitting-glossary.md)
 - [Por que importa que "as mesmas entradas deem a mesma resposta" na pesquisa de trading](pt/22-same-inputs-same-answer.md)
 - [Uma palavra para testar uma regra de negociação: o comitê](pt/23-committee-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a configuração](pt/24-setting-glossary.md)
 
 ## Deutsch
 
@@ -105,6 +108,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: die Überanpassung](de/21-overfitting-glossary.md)
 - [Warum es in der Handelsforschung zählt, dass gleiche Eingaben die gleiche Antwort geben](de/22-same-inputs-same-answer.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Komitee](de/23-committee-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Einstellung](de/24-setting-glossary.md)
 
 ## 日本語
 
@@ -131,6 +135,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：過剰適合](ja/21-overfitting-glossary.md)
 - [「同じ入力からは同じ答え」がトレード研究で大事な理由](ja/22-same-inputs-same-answer.md)
 - [取引ルールを確かめるための言葉：委員会](ja/23-committee-glossary.md)
+- [取引ルールを確かめるための言葉：設定](ja/24-setting-glossary.md)
 
 ## 한국어
 
@@ -157,5 +162,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 과적합](ko/21-overfitting-glossary.md)
 - [트레이딩 연구에서 "같은 입력이면 같은 답"이 중요한 이유](ko/22-same-inputs-same-answer.md)
 - [거래 규칙을 검증하는 말: 위원회](ko/23-committee-glossary.md)
+- [거래 규칙을 검증하는 말: 설정](ko/24-setting-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
