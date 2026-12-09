@@ -28,6 +28,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Why "the same inputs give the same answer" matters for trading research](en/22-same-inputs-same-answer.md)
 - [A word for testing a trading rule: committee](en/23-committee-glossary.md)
 - [A word for testing a trading rule: setting](en/24-setting-glossary.md)
+- [A word for testing a trading rule: the funnel](en/25-funnel-glossary.md)
 
 ## Español
 
@@ -55,6 +56,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Por qué importa que "las mismas entradas den la misma respuesta" en la investigación de trading](es/22-same-inputs-same-answer.md)
 - [Una palabra para poner a prueba una regla de trading: el comité](es/23-committee-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el ajuste](es/24-setting-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el embudo](es/25-funnel-glossary.md)
 
 ## Português
 
@@ -82,6 +84,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Por que importa que "as mesmas entradas deem a mesma resposta" na pesquisa de trading](pt/22-same-inputs-same-answer.md)
 - [Uma palavra para testar uma regra de negociação: o comitê](pt/23-committee-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a configuração](pt/24-setting-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o funil](pt/25-funnel-glossary.md)
 
 ## Deutsch
 
@@ -109,6 +112,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Warum es in der Handelsforschung zählt, dass gleiche Eingaben die gleiche Antwort geben](de/22-same-inputs-same-answer.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Komitee](de/23-committee-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Einstellung](de/24-setting-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: der Trichter](de/25-funnel-glossary.md)
 
 ## 日本語
 
@@ -136,6 +140,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [「同じ入力からは同じ答え」がトレード研究で大事な理由](ja/22-same-inputs-same-answer.md)
 - [取引ルールを確かめるための言葉：委員会](ja/23-committee-glossary.md)
 - [取引ルールを確かめるための言葉：設定](ja/24-setting-glossary.md)
+- [取引ルールを確かめるための言葉：ファネル](ja/25-funnel-glossary.md)
 
 ## 한국어
 
@@ -163,5 +168,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [트레이딩 연구에서 "같은 입력이면 같은 답"이 중요한 이유](ko/22-same-inputs-same-answer.md)
 - [거래 규칙을 검증하는 말: 위원회](ko/23-committee-glossary.md)
 - [거래 규칙을 검증하는 말: 설정](ko/24-setting-glossary.md)
+- [거래 규칙을 검증하는 말: 퍼널](ko/25-funnel-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
