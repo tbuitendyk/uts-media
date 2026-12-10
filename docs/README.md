@@ -29,6 +29,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: committee](en/23-committee-glossary.md)
 - [A word for testing a trading rule: setting](en/24-setting-glossary.md)
 - [A word for testing a trading rule: the funnel](en/25-funnel-glossary.md)
+- [A word for testing a trading rule: stage](en/26-stage-glossary.md)
 
 ## Español
 
@@ -57,6 +58,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el comité](es/23-committee-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el ajuste](es/24-setting-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el embudo](es/25-funnel-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: la etapa](es/26-stage-glossary.md)
 
 ## Português
 
@@ -85,6 +87,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o comitê](pt/23-committee-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a configuração](pt/24-setting-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o funil](pt/25-funnel-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a etapa](pt/26-stage-glossary.md)
 
 ## Deutsch
 
@@ -113,6 +116,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: das Komitee](de/23-committee-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Einstellung](de/24-setting-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Trichter](de/25-funnel-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Stufe](de/26-stage-glossary.md)
 
 ## 日本語
 
@@ -141,6 +145,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：委員会](ja/23-committee-glossary.md)
 - [取引ルールを確かめるための言葉：設定](ja/24-setting-glossary.md)
 - [取引ルールを確かめるための言葉：ファネル](ja/25-funnel-glossary.md)
+- [取引ルールを確かめるための言葉：ステージ](ja/26-stage-glossary.md)
 
 ## 한국어
 
@@ -169,5 +174,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 위원회](ko/23-committee-glossary.md)
 - [거래 규칙을 검증하는 말: 설정](ko/24-setting-glossary.md)
 - [거래 규칙을 검증하는 말: 퍼널](ko/25-funnel-glossary.md)
+- [거래 규칙을 검증하는 말: 단계](ko/26-stage-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
