@@ -31,6 +31,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the funnel](en/25-funnel-glossary.md)
 - [A word for testing a trading rule: stage](en/26-stage-glossary.md)
 - [A word for testing a trading rule: the live trade](en/27-live-trade-glossary.md)
+- [A word for testing a trading rule: retraining](en/28-retraining-glossary.md)
 
 ## Español
 
@@ -61,6 +62,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el embudo](es/25-funnel-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la etapa](es/26-stage-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la operación en vivo](es/27-live-trade-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el reentrenamiento](es/28-retraining-glossary.md)
 
 ## Português
 
@@ -91,6 +93,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o funil](pt/25-funnel-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a etapa](pt/26-stage-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a operação ao vivo](pt/27-live-trade-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o retreinamento](pt/28-retraining-glossary.md)
 
 ## Deutsch
 
@@ -121,6 +124,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: der Trichter](de/25-funnel-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Stufe](de/26-stage-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Live-Trade](de/27-live-trade-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: das Nachtrainieren](de/28-retraining-glossary.md)
 
 ## 日本語
 
@@ -151,6 +155,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：ファネル](ja/25-funnel-glossary.md)
 - [取引ルールを確かめるための言葉：ステージ](ja/26-stage-glossary.md)
 - [取引ルールを確かめるための言葉：ライブ取引](ja/27-live-trade-glossary.md)
+- [取引ルールを確かめるための言葉：再学習](ja/28-retraining-glossary.md)
 
 ## 한국어
 
@@ -181,5 +186,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 퍼널](ko/25-funnel-glossary.md)
 - [거래 규칙을 검증하는 말: 단계](ko/26-stage-glossary.md)
 - [거래 규칙을 검증하는 말: 실시간 거래](ko/27-live-trade-glossary.md)
+- [거래 규칙을 검증하는 말: 재학습](ko/28-retraining-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
