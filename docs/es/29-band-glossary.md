@@ -10,11 +10,11 @@ La banda es el tamaño de movimiento que cuenta. En el software que construimos,
 
 ## Por qué importa
 
-Con tres respuestas, no saber nada ya puntúa 33,3 %: uno de cada tres. Un pronóstico que acierta un tercio de las veces no ha aprendido nada, por bien que suene. La banda también impide que movimientos diminutos, que la comisión se comería, cuenten como aciertos.
+Con tres respuestas, no saber nada ya acierta uno de cada tres. Un pronóstico que acierta un tercio de las veces no ha aprendido nada, por bien que suene. La banda también impide que movimientos diminutos, que la comisión se comería, cuenten como aciertos.
 
 ## Cómo se juzga
 
-Dos líneas acompañan a cada resultado. La fija: no saber nada puntúa 33,3 % entre baja, fuera y sube, y no operar da cero después de la comisión. La móvil: el mismo pronóstico puntuado en ejecuciones sin información. Para aprobar hacen falta las dos, y después historial que nunca vio.
+Dos líneas acompañan a cada resultado. La fija: no saber nada acierta uno de cada tres entre baja, fuera y sube, y no operar da cero después de la comisión. La móvil: el mismo pronóstico puntuado en ejecuciones sin información. Para aprobar hacen falta las dos, y después historial que nunca vio.
 
 ## Dónde encaja entre las demás comprobaciones
 

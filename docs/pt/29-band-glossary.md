@@ -10,11 +10,11 @@ A banda é o tamanho de movimento que conta. No software que construímos, uma p
 
 ## Por que importa
 
-Com três respostas, não saber nada já pontua 33,3%: uma em três. Uma previsão que acerta um terço das vezes não aprendeu nada, por melhor que isso soe. A banda também impede que movimentos minúsculos, que a taxa engoliria, contem como acertos.
+Com três respostas, não saber nada já acerta uma em três. Uma previsão que acerta um terço das vezes não aprendeu nada, por melhor que isso soe. A banda também impede que movimentos minúsculos, que a taxa engoliria, contem como acertos.
 
 ## Como é julgada
 
-Duas linhas ficam ao lado de cada resultado. A fixa: não saber nada pontua 33,3% entre desce, fora e sobe, e não negociar dá zero depois da taxa. A móvel: a mesma previsão pontuada em execuções sem informação. Para passar são precisas as duas, e depois um histórico que nunca viu.
+Duas linhas ficam ao lado de cada resultado. A fixa: não saber nada acerta uma em três entre desce, fora e sobe, e não negociar dá zero depois da taxa. A móvel: a mesma previsão pontuada em execuções sem informação. Para passar são precisas as duas, e depois um histórico que nunca viu.
 
 ## Onde se encaixa entre as outras verificações
 

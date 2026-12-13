@@ -10,11 +10,11 @@ Das Band ist die Größe der Bewegung, die zählt. In der Software, die wir baue
 
 ## Warum es wichtig ist
 
-Mit drei Antworten erreicht Nichtwissen schon 33,3 %: eins von drei. Eine Prognose, die in einem Drittel der Fälle richtig liegt, hat nichts gelernt, so gut das klingt. Das Band verhindert auch, dass winzige Bewegungen, die die Gebühr schlucken würde, als Treffer zählen.
+Mit drei Antworten trifft Nichtwissen schon eins von drei. Eine Prognose, die in einem Drittel der Fälle richtig liegt, hat nichts gelernt, so gut das klingt. Das Band verhindert auch, dass winzige Bewegungen, die die Gebühr schlucken würde, als Treffer zählen.
 
 ## Wie geurteilt wird
 
-Zwei Linien stehen neben jedem Ergebnis. Die feste: Nichtwissen erreicht 33,3 % bei runter, draußen und hoch, und nicht zu handeln ergibt nach der Gebühr null. Die bewegliche: dieselbe Prognose, gemessen auf Läufen ohne Information. Bestehen heißt beide schlagen, und dann nie gesehene Historie.
+Zwei Linien stehen neben jedem Ergebnis. Die feste: Nichtwissen trifft eins von drei bei runter, draußen und hoch, und nicht zu handeln ergibt nach der Gebühr null. Die bewegliche: dieselbe Prognose, gemessen auf Läufen ohne Information. Bestehen heißt beide schlagen, und dann nie gesehene Historie.
 
 ## Wo es zwischen den anderen Prüfungen steht
 
