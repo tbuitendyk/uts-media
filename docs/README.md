@@ -36,6 +36,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Watching live trades: what a live record can and cannot tell you](en/30-watching-live-trades.md)
 - [A word for testing a trading rule: the fee](en/31-fee-glossary.md)
 - [A word for testing a trading rule: train](en/32-train-glossary.md)
+- [A word for testing a trading rule: test](en/33-test-glossary.md)
 
 ## Español
 
@@ -71,6 +72,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ver operaciones en vivo: lo que un registro en vivo puede decir y lo que no](es/30-watching-live-trades.md)
 - [Una palabra para poner a prueba una regla de trading: la comisión](es/31-fee-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el entrenamiento](es/32-train-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: la prueba](es/33-test-glossary.md)
 
 ## Português
 
@@ -106,6 +108,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Acompanhar operações ao vivo: o que um registro ao vivo pode e não pode dizer](pt/30-watching-live-trades.md)
 - [Uma palavra para testar uma regra de negociação: a taxa](pt/31-fee-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o treino](pt/32-train-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o teste](pt/33-test-glossary.md)
 
 ## Deutsch
 
@@ -141,6 +144,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Live-Trades beobachten: was eine Live-Bilanz sagen kann und was nicht](de/30-watching-live-trades.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Gebühr](de/31-fee-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: Training](de/32-train-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: Test](de/33-test-glossary.md)
 
 ## 日本語
 
@@ -176,6 +180,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [ライブ取引を見る：ライブの記録から分かることと分からないこと](ja/30-watching-live-trades.md)
 - [取引ルールを確かめるための言葉：手数料](ja/31-fee-glossary.md)
 - [取引ルールを確かめるための言葉：学習](ja/32-train-glossary.md)
+- [取引ルールを確かめるための言葉：テスト](ja/33-test-glossary.md)
 
 ## 한국어
 
@@ -211,5 +216,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [라이브 거래 지켜보기: 라이브 기록이 말해 줄 수 있는 것과 없는 것](ko/30-watching-live-trades.md)
 - [거래 규칙을 검증하는 말: 수수료](ko/31-fee-glossary.md)
 - [거래 규칙을 검증하는 말: 학습](ko/32-train-glossary.md)
+- [거래 규칙을 검증하는 말: 테스트](ko/33-test-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
