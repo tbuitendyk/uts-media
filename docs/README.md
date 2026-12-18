@@ -38,6 +38,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: train](en/32-train-glossary.md)
 - [A word for testing a trading rule: test](en/33-test-glossary.md)
 - [A word for testing a trading rule: the survivor](en/34-survivor-glossary.md)
+- [A word for testing a trading rule: history](en/35-history-glossary.md)
 
 ## Español
 
@@ -75,6 +76,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el entrenamiento](es/32-train-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la prueba](es/33-test-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la superviviente](es/34-survivor-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el historial](es/35-history-glossary.md)
 
 ## Português
 
@@ -112,6 +114,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o treino](pt/32-train-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o teste](pt/33-test-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a sobrevivente](pt/34-survivor-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o histórico](pt/35-history-glossary.md)
 
 ## Deutsch
 
@@ -149,6 +152,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: Training](de/32-train-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: Test](de/33-test-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Überlebende](de/34-survivor-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Historie](de/35-history-glossary.md)
 
 ## 日本語
 
@@ -186,6 +190,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：学習](ja/32-train-glossary.md)
 - [取引ルールを確かめるための言葉：テスト](ja/33-test-glossary.md)
 - [取引ルールを確かめるための言葉：生き残り](ja/34-survivor-glossary.md)
+- [取引ルールを確かめるための言葉：履歴](ja/35-history-glossary.md)
 
 ## 한국어
 
@@ -223,5 +228,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 학습](ko/32-train-glossary.md)
 - [거래 규칙을 검증하는 말: 테스트](ko/33-test-glossary.md)
 - [거래 규칙을 검증하는 말: 생존자](ko/34-survivor-glossary.md)
+- [거래 규칙을 검증하는 말: 이력](ko/35-history-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
