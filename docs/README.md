@@ -43,6 +43,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: Construct](en/37-construct-glossary.md)
 - [Beat something simple: why a trading rule must clear more than zero](en/38-beat-something-simple.md)
 - [A word for testing a trading rule: the release](en/39-release-glossary.md)
+- [A word for testing a trading rule: the baseline](en/40-baseline-glossary.md)
 
 ## Español
 
@@ -85,6 +86,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: Construct](es/37-construct-glossary.md)
 - [Superar algo simple: por qué una regla de trading debe superar algo más que el cero](es/38-beat-something-simple.md)
 - [Una palabra para poner a prueba una regla de trading: la versión](es/39-release-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: la línea de base](es/40-baseline-glossary.md)
 
 ## Português
 
@@ -127,6 +129,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: Construct](pt/37-construct-glossary.md)
 - [Vencer algo simples: por que uma regra de trading precisa superar mais do que o zero](pt/38-beat-something-simple.md)
 - [Uma palavra para testar uma regra de negociação: a versão](pt/39-release-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a linha de base](pt/40-baseline-glossary.md)
 
 ## Deutsch
 
@@ -169,6 +172,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: Construct](de/37-construct-glossary.md)
 - [Etwas Einfaches schlagen: warum eine Handelsregel mehr als die Null überbieten muss](de/38-beat-something-simple.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Release](de/39-release-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Vergleichslinie](de/40-baseline-glossary.md)
 
 ## 日本語
 
@@ -211,6 +215,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：Construct](ja/37-construct-glossary.md)
 - [単純なものに勝つ：売買ルールが超えるべきはゼロではない](ja/38-beat-something-simple.md)
 - [取引ルールを確かめるための言葉：リリース](ja/39-release-glossary.md)
+- [取引ルールを確かめるための言葉：基準線](ja/40-baseline-glossary.md)
 
 ## 한국어
 
@@ -253,5 +258,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: Construct](ko/37-construct-glossary.md)
 - [단순한 것을 이기기: 매매 규칙이 넘어야 할 것은 0이 아니다](ko/38-beat-something-simple.md)
 - [거래 규칙을 검증하는 말: 릴리스](ko/39-release-glossary.md)
+- [거래 규칙을 검증하는 말: 기준선](ko/40-baseline-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
