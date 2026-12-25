@@ -46,6 +46,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the baseline](en/40-baseline-glossary.md)
 - [A word for testing a trading rule: the exchange key](en/41-exchange-key-glossary.md)
 - [A word for testing a trading rule: the data source](en/42-data-source-glossary.md)
+- [A word for testing a trading rule: luck](en/43-luck-glossary.md)
 
 ## Español
 
@@ -91,6 +92,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: la línea de base](es/40-baseline-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la clave del exchange](es/41-exchange-key-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la fuente de datos](es/42-data-source-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: la suerte](es/43-luck-glossary.md)
 
 ## Português
 
@@ -136,6 +138,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: a linha de base](pt/40-baseline-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a chave da corretora](pt/41-exchange-key-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a fonte de dados](pt/42-data-source-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a sorte](pt/43-luck-glossary.md)
 
 ## Deutsch
 
@@ -181,6 +184,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: die Vergleichslinie](de/40-baseline-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Börsenschlüssel](de/41-exchange-key-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Datenquelle](de/42-data-source-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: Glück](de/43-luck-glossary.md)
 
 ## 日本語
 
@@ -226,6 +230,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：基準線](ja/40-baseline-glossary.md)
 - [取引ルールを確かめるための言葉：取引所のAPIキー](ja/41-exchange-key-glossary.md)
 - [取引ルールを確かめるための言葉：データの出どころ](ja/42-data-source-glossary.md)
+- [取引ルールを確かめるための言葉：運](ja/43-luck-glossary.md)
 
 ## 한국어
 
@@ -271,5 +276,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 기준선](ko/40-baseline-glossary.md)
 - [거래 규칙을 검증하는 말: 거래소 API 키](ko/41-exchange-key-glossary.md)
 - [거래 규칙을 검증하는 말: 데이터 출처](ko/42-data-source-glossary.md)
+- [거래 규칙을 검증하는 말: 운](ko/43-luck-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
