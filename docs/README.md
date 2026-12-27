@@ -48,6 +48,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the data source](en/42-data-source-glossary.md)
 - [A word for testing a trading rule: luck](en/43-luck-glossary.md)
 - [A word for testing a trading rule: the signal](en/44-signal-glossary.md)
+- [A word for testing a trading rule: noise](en/45-noise-glossary.md)
 
 ## Español
 
@@ -95,6 +96,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: la fuente de datos](es/42-data-source-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la suerte](es/43-luck-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la señal](es/44-signal-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el ruido](es/45-noise-glossary.md)
 
 ## Português
 
@@ -142,6 +144,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: a fonte de dados](pt/42-data-source-glossary.md)
 - [Uma palavra para testar uma regra de negociação: a sorte](pt/43-luck-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o sinal](pt/44-signal-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o ruído](pt/45-noise-glossary.md)
 
 ## Deutsch
 
@@ -189,6 +192,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: die Datenquelle](de/42-data-source-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: Glück](de/43-luck-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Signal](de/44-signal-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: das Rauschen](de/45-noise-glossary.md)
 
 ## 日本語
 
@@ -236,6 +240,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：データの出どころ](ja/42-data-source-glossary.md)
 - [取引ルールを確かめるための言葉：運](ja/43-luck-glossary.md)
 - [取引ルールを確かめるための言葉：シグナル](ja/44-signal-glossary.md)
+- [取引ルールを確かめるための言葉：ノイズ](ja/45-noise-glossary.md)
 
 ## 한국어
 
@@ -283,5 +288,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 데이터 출처](ko/42-data-source-glossary.md)
 - [거래 규칙을 검증하는 말: 운](ko/43-luck-glossary.md)
 - [거래 규칙을 검증하는 말: 신호](ko/44-signal-glossary.md)
+- [거래 규칙을 검증하는 말: 잡음](ko/45-noise-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
