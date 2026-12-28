@@ -49,7 +49,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: luck](en/43-luck-glossary.md)
 - [A word for testing a trading rule: the signal](en/44-signal-glossary.md)
 - [A word for testing a trading rule: noise](en/45-noise-glossary.md)
-- ["Trace it back: a trading result is only as good as your record of where it came from"](en/46-trace-it-back.md)
+- [Trace it back: a trading result is only as good as your record of where it came from](en/46-trace-it-back.md)
 - [A word for testing a trading rule: the sample](en/47-sample-glossary.md)
 
 ## Español
@@ -99,7 +99,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: la suerte](es/43-luck-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: la señal](es/44-signal-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el ruido](es/45-noise-glossary.md)
-- ["Rastrearlo hasta el origen: un resultado de trading vale lo que vale el registro de dónde salió"](es/46-trace-it-back.md)
+- [Rastrearlo hasta el origen: un resultado de trading vale lo que vale el registro de dónde salió](es/46-trace-it-back.md)
 - [Una palabra para poner a prueba una regla de trading: la muestra](es/47-sample-glossary.md)
 
 ## Português
@@ -149,7 +149,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: a sorte](pt/43-luck-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o sinal](pt/44-signal-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o ruído](pt/45-noise-glossary.md)
-- ["Rastrear até a origem: um resultado de trading vale o registro de onde ele veio"](pt/46-trace-it-back.md)
+- [Rastrear até a origem: um resultado de trading vale o registro de onde ele veio](pt/46-trace-it-back.md)
 - [Uma palavra para testar uma regra de negociação: a amostra](pt/47-sample-glossary.md)
 
 ## Deutsch
@@ -199,7 +199,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: Glück](de/43-luck-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Signal](de/44-signal-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: das Rauschen](de/45-noise-glossary.md)
-- ["Zurückverfolgen: Ein Handelsergebnis ist nur so gut wie die Aufzeichnung, woher es kommt"](de/46-trace-it-back.md)
+- [Zurückverfolgen: Ein Handelsergebnis ist nur so gut wie die Aufzeichnung, woher es kommt](de/46-trace-it-back.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Stichprobe](de/47-sample-glossary.md)
 
 ## 日本語
@@ -249,7 +249,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：運](ja/43-luck-glossary.md)
 - [取引ルールを確かめるための言葉：シグナル](ja/44-signal-glossary.md)
 - [取引ルールを確かめるための言葉：ノイズ](ja/45-noise-glossary.md)
-- ["さかのぼれること：売買の結果の価値は、どこから来たかの記録で決まる"](ja/46-trace-it-back.md)
+- [さかのぼれること：売買の結果の価値は、どこから来たかの記録で決まる](ja/46-trace-it-back.md)
 - [取引ルールを確かめるための言葉：サンプル](ja/47-sample-glossary.md)
 
 ## 한국어
@@ -299,7 +299,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 운](ko/43-luck-glossary.md)
 - [거래 규칙을 검증하는 말: 신호](ko/44-signal-glossary.md)
 - [거래 규칙을 검증하는 말: 잡음](ko/45-noise-glossary.md)
-- ["거슬러 올라가기: 매매 결과의 가치는 그것이 어디서 왔는지에 대한 기록에 달려 있다"](ko/46-trace-it-back.md)
+- [거슬러 올라가기: 매매 결과의 가치는 그것이 어디서 왔는지에 대한 기록에 달려 있다](ko/46-trace-it-back.md)
 - [거래 규칙을 검증하는 말: 표본](ko/47-sample-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.

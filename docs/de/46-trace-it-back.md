@@ -1,4 +1,4 @@
-# "Zurückverfolgen: Ein Handelsergebnis ist nur so gut wie die Aufzeichnung, woher es kommt"
+# Zurückverfolgen: Ein Handelsergebnis ist nur so gut wie die Aufzeichnung, woher es kommt
 
 _Ein Backtest, den man nicht genau wiederholen kann, ist eine Behauptung, kein Beleg. Was in der Praxis verloren geht, eine einfache Gewohnheit, die es festhält, und warum man so eine still geänderte Regel entdeckt._
 

@@ -1,4 +1,4 @@
-# "Rastrearlo hasta el origen: un resultado de trading vale lo que vale el registro de dónde salió"
+# Rastrearlo hasta el origen: un resultado de trading vale lo que vale el registro de dónde salió
 
 _Un backtest que no puede reproducir con exactitud es una afirmación, no una prueba. Qué se pierde en la práctica, un hábito sencillo para conservarlo y por qué así se descubre una regla que alguien cambió sin decirlo._
 

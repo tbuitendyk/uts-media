@@ -1,4 +1,4 @@
-# "Rastrear até a origem: um resultado de trading vale o registro de onde ele veio"
+# Rastrear até a origem: um resultado de trading vale o registro de onde ele veio
 
 _Um backtest que você não consegue reproduzir com exatidão é uma afirmação, não uma evidência. O que se perde na prática, um hábito simples para guardar isso e por que é assim que se descobre uma regra alterada sem aviso._
 

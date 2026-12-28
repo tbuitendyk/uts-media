@@ -1,4 +1,4 @@
-# "Trace it back: a trading result is only as good as your record of where it came from"
+# Trace it back: a trading result is only as good as your record of where it came from
 
 _A backtest you cannot reproduce exactly is a claim, not evidence. What goes missing in practice, a simple habit that keeps it, and why it is how you catch a rule that was quietly changed._
 
