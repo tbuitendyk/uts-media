@@ -51,6 +51,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: noise](en/45-noise-glossary.md)
 - [Trace it back: a trading result is only as good as your record of where it came from](en/46-trace-it-back.md)
 - [A word for testing a trading rule: the sample](en/47-sample-glossary.md)
+- [A word for testing a trading rule: the regime](en/48-regime-glossary.md)
 
 ## Español
 
@@ -101,6 +102,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el ruido](es/45-noise-glossary.md)
 - [Rastrearlo hasta el origen: un resultado de trading vale lo que vale el registro de dónde salió](es/46-trace-it-back.md)
 - [Una palabra para poner a prueba una regla de trading: la muestra](es/47-sample-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: el régimen de mercado](es/48-regime-glossary.md)
 
 ## Português
 
@@ -151,6 +153,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o ruído](pt/45-noise-glossary.md)
 - [Rastrear até a origem: um resultado de trading vale o registro de onde ele veio](pt/46-trace-it-back.md)
 - [Uma palavra para testar uma regra de negociação: a amostra](pt/47-sample-glossary.md)
+- [Uma palavra para testar uma regra de negociação: o regime de mercado](pt/48-regime-glossary.md)
 
 ## Deutsch
 
@@ -201,6 +204,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: das Rauschen](de/45-noise-glossary.md)
 - [Zurückverfolgen: Ein Handelsergebnis ist nur so gut wie die Aufzeichnung, woher es kommt](de/46-trace-it-back.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: die Stichprobe](de/47-sample-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Marktphase](de/48-regime-glossary.md)
 
 ## 日本語
 
@@ -251,6 +255,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：ノイズ](ja/45-noise-glossary.md)
 - [さかのぼれること：売買の結果の価値は、どこから来たかの記録で決まる](ja/46-trace-it-back.md)
 - [取引ルールを確かめるための言葉：サンプル](ja/47-sample-glossary.md)
+- [取引ルールを確かめるための言葉：相場局面](ja/48-regime-glossary.md)
 
 ## 한국어
 
@@ -301,5 +306,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 잡음](ko/45-noise-glossary.md)
 - [거슬러 올라가기: 매매 결과의 가치는 그것이 어디서 왔는지에 대한 기록에 달려 있다](ko/46-trace-it-back.md)
 - [거래 규칙을 검증하는 말: 표본](ko/47-sample-glossary.md)
+- [거래 규칙을 검증하는 말: 시장 국면](ko/48-regime-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
