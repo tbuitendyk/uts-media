@@ -54,6 +54,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [A word for testing a trading rule: the regime](en/48-regime-glossary.md)
 - [A word for testing a trading rule: the drawdown](en/49-drawdown-glossary.md)
 - [A word for testing a trading rule: the backtest](en/50-backtest-glossary.md)
+- [A word for testing a trading rule: significance](en/51-significance-glossary.md)
 
 ## Español
 
@@ -107,6 +108,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Una palabra para poner a prueba una regla de trading: el régimen de mercado](es/48-regime-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el drawdown](es/49-drawdown-glossary.md)
 - [Una palabra para poner a prueba una regla de trading: el backtest](es/50-backtest-glossary.md)
+- [Una palabra para poner a prueba una regla de trading: la significancia](es/51-significance-glossary.md)
 
 ## Português
 
@@ -160,6 +162,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Uma palavra para testar uma regra de negociação: o regime de mercado](pt/48-regime-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o drawdown](pt/49-drawdown-glossary.md)
 - [Uma palavra para testar uma regra de negociação: o backtest](pt/50-backtest-glossary.md)
+- [Uma palavra para testar uma regra de negociação: a significância](pt/51-significance-glossary.md)
 
 ## Deutsch
 
@@ -213,6 +216,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [Ein Begriff für die Prüfung einer Handelsregel: die Marktphase](de/48-regime-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Drawdown](de/49-drawdown-glossary.md)
 - [Ein Begriff für die Prüfung einer Handelsregel: der Backtest](de/50-backtest-glossary.md)
+- [Ein Begriff für die Prüfung einer Handelsregel: die Signifikanz](de/51-significance-glossary.md)
 
 ## 日本語
 
@@ -266,6 +270,7 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [取引ルールを確かめるための言葉：相場局面](ja/48-regime-glossary.md)
 - [取引ルールを確かめるための言葉：ドローダウン](ja/49-drawdown-glossary.md)
 - [取引ルールを確かめるための言葉：バックテスト](ja/50-backtest-glossary.md)
+- [取引ルールを確かめるための言葉：有意性](ja/51-significance-glossary.md)
 
 ## 한국어
 
@@ -319,5 +324,6 @@ Plain articles on testing whether a trading rule is real or luck, from [Ultimate
 - [거래 규칙을 검증하는 말: 시장 국면](ko/48-regime-glossary.md)
 - [거래 규칙을 검증하는 말: 낙폭(드로다운)](ko/49-drawdown-glossary.md)
 - [거래 규칙을 검증하는 말: 백테스트](ko/50-backtest-glossary.md)
+- [거래 규칙을 검증하는 말: 유의성](ko/51-significance-glossary.md)
 
 Software, not financial advice. Trading carries a substantial risk of loss.
